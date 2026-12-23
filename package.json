@@ -17,14 +17,14 @@
 		"node": ">=20"
 	},
 	"dependencies": {
-		"@elgato/streamdeck": "^3.0.2",
-		"@opencode/client": "^2.0.29"
+		"@elgato/streamdeck": "^3.0.8",
+		"@opencode/client": "^2.6.6"
 	},
 	"devDependencies": {
-		"@elgato/cli": "^1.7.1",
-		"@tsconfig/node20": "^20.1.4",
-		"@types/node": "^26.6.5",
+		"@elgato/cli": "^1.10.7",
+		"@tsconfig/node20": "^20.1.11",
+		"@types/node": "^26.6.12",
 		"esbuild": "^0.28.2",
-		"typescript": "^7.0.2"
+		"typescript": "^7.1.2"
 	}
 }
